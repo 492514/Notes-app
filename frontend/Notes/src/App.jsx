@@ -11,7 +11,7 @@ const App = () => {
    const [isDescriptionEditing, setIsDescriptionEditing] = useState(null);
   const [discriptionval, setdiscriptionval] = useState('')
   function fetchAllData(){
-    axios.get("http://localhost:3000/api/notes")
+    axios.get("https://notes-app-s97q.onrender.com/api/notes")
   .then((res)=>{
     setvalue(res.data.note)
    
@@ -19,7 +19,7 @@ const App = () => {
   }
 
   function deleteHandle(noteid){
-   axios.delete("http://localhost:3000/api/notes/"+noteid)
+   axios.delete("https://notes-app-s97q.onrender.com/api/notes/"+noteid)
    .then(()=>{
      fetchAllData()
    })
@@ -28,7 +28,7 @@ const App = () => {
   function createNote(e){
    e.preventDefault()
   const {title,discription} = e.target.elements;
-  axios.post('http://localhost:3000/api/notes',{title:title.value,discription:discription.value})
+  axios.post('https://notes-app-s97q.onrender.com/api/notes',{title:title.value,discription:discription.value})
   .then(() =>{
    fetchAllData()
   })
@@ -38,7 +38,7 @@ const App = () => {
 
   function updateTitleNote(noteid){
    console.log(titleval,discriptionval)
-   axios.patch(`http://localhost:3000/api/notes/${noteid}`,{title:titleval,discription:discriptionval})
+   axios.patch(`https://notes-app-s97q.onrender.com/api/notes/${noteid}`,{title:titleval,discription:discriptionval})
    .then(()=>{
     fetchAllData()
     setIsEditing(null)
