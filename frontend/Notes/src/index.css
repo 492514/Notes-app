@@ -1,0 +1,189 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+  background-color: #f5f7fb;
+}
+
+.maindiv{
+  min-height: 100%;
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.formBox{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.formBox form{
+  width: 400px;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  border: 1px solid #e2e8f0;
+  transition: 0.3s;
+}
+
+.formBox form:hover{
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Inputs */
+
+.formBox input{
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.formBox input:focus{
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99,102,241,0.15);
+}
+
+/* Button */
+
+.formBox button{
+  height: 38px;
+  border: none;
+  border-radius: 6px;
+  background: #6366f1;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.formBox button:hover{
+  background: #4f46e5;
+}
+
+.notes{
+  height: 200px;
+  width: 300px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  border: 1px solid #e2e8f0;
+}
+
+.notes:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+/* Title */
+
+.notes .discriptionPara{
+  color: #1e293b;
+  font-weight: 600;
+  font-size: 18px;
+  object-fit: cover;
+
+}
+
+.notes .titlePara{
+ color: #1e293b;
+  font-weight: 600;
+  font-size: 30px;
+  object-fit: cover;
+  border-bottom: 1.5px solid #1e293b;
+}
+/* Input */
+
+.titleInput{
+  height: 40px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  font-size: 16px;
+}
+
+.titleInput:focus{
+  border-color: #6366f1;
+}
+
+.discriptionInput{
+  height: 40px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  font-size: 16px;
+}
+
+.discriptionInput:focus{
+  border-color: #6366f1;
+}
+
+/* Buttons */
+
+.buttons{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.buttons button{
+  flex: 1;
+  height: 35px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+/* Edit Button */
+
+.editBtn{
+  background: #6366f1;
+  color: white;
+}
+
+.editBtn:hover{
+  background: #4f46e5;
+}
+
+/* Delete Button */
+
+.deleteBtn{
+  background: #ef4444;
+  color: white;
+}
+
+.deleteBtn:hover{
+  background: #dc2626;
+}
